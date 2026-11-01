@@ -53,8 +53,7 @@ const elMax = Math.max(...['Fire', 'Earth', 'Air', 'Water'].map((e) => m.element
             {chords.map((c) => <path d={c.d} data-a={c.a} data-b={c.b} data-themes={c.themes.join(' ')} pathLength="1" />)}
           </g>
           <circle cx={C} cy={C} r="46" class="core" />
-          <text x={C} y={C - 4} text-anchor="middle" class="core-t">Anish</text>
-          <text x={C} y={C + 16} text-anchor="middle" class="core-s">Gemini · Gen · 8</text>
+          <text x={C} y={C + 7} text-anchor="middle" class="core-t">Anish</text>
           {pts.map((p) => (
             <g class:list={['node', { on: p.i === 0 }]} data-id={p.id} data-themes={p.themes.join(' ')} tabindex="0" role="button" aria-label={`${p.role}: ${p.value}`} style={`--d:${p.i * 60}ms`}>
               <circle cx={p.x.toFixed(1)} cy={p.y.toFixed(1)} r="30" class="halo" />
@@ -262,7 +261,6 @@ const elMax = Math.max(...['Fire', 'Earth', 'Air', 'Water'].map((e) => m.element
   @keyframes sm-draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
   .core { fill: #161c14; stroke: var(--n-gold); stroke-width: 1.4; }
   .core-t { fill: var(--n-ink); font-family: var(--serif) !important; font-size: 21px; }
-  .core-s { fill: var(--n-muted); font-size: 10px; letter-spacing: .08em; }
   .node { cursor: pointer; outline: none; animation: sm-pop .6s var(--d) cubic-bezier(.2, .8, .2, 1.2) both; transform-box: fill-box; }
   @keyframes sm-pop { from { opacity: .3; } to { opacity: 1; } }
   .node .halo { fill: var(--n-gold); opacity: 0; transition: opacity .3s; }
@@ -338,7 +336,7 @@ const elMax = Math.max(...['Fire', 'Earth', 'Air', 'Water'].map((e) => m.element
   .sm-season span:not(.sm-k):not(.py-y) { font-weight: 600; }
   .py-d { flex: 1 1 18rem; margin: 0; color: var(--ink); }
   .sm-foot { margin: .9rem 0 0; font-size: .82rem; color: var(--muted); }
-  @media (max-width: 640px) { .sm-night { padding: 1rem .6rem 1.4rem; } .node .lab-s { font-size: 14px; } .node .lab-v { font-size: 18px; } .node .mark { font-size: 21px; } .node .mark.small { font-size: 15px; } .core-s { display: none; } .core-t { font-size: 24px; } }
+  @media (max-width: 640px) { .sm-night { padding: 1rem .6rem 1.4rem; } .node .lab-s { font-size: 14px; } .node .lab-v { font-size: 18px; } .node .mark { font-size: 21px; } .node .mark.small { font-size: 15px; } .core-t { font-size: 24px; } }
   @media (max-width: 520px) { .sm-bgrow { grid-template-columns: 90px 1fr; } .sm-nums b { font-size: 2.1rem; } }
   @media (prefers-reduced-motion: reduce) { .sm-ring, .node, .node.on .halo, .sm-chords path.on, .sm-card.swap, .sm-tabpanel { animation: none !important; } }
 </style>
