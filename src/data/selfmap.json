@@ -1,0 +1,288 @@
+{
+  "eyebrow": "How I'm wired",
+  "title": "The blueprint",
+  "intro": "Astrology, Human Design, numerology, the Chinese zodiac and the Enneagram, laid over each other. I use them as mirrors rather than rules. Tap any point on the chart to see what it says, or pick a theme to see where the systems agree.",
+  "thesis": "A Gemini-sun connector, built as a Generator, walking a Life Path 8 of power and impact.",
+  "themes": {
+    "express": {
+      "label": "Expressing",
+      "text": "Voice and creativity are central, not a side hobby. Being unseen drains me."
+    },
+    "build": {
+      "label": "Building",
+      "text": "I make ideas real. Steady, compounding effort is where my confidence comes from."
+    },
+    "lead": {
+      "label": "Leading",
+      "text": "I'm built to start things and set direction, then run them well."
+    },
+    "insight": {
+      "label": "Seeking truth",
+      "text": "I need time alone to think, and I learn by living it first."
+    },
+    "feel": {
+      "label": "Feeling deeply",
+      "text": "My emotions carry real information. Warmth is part of how I work."
+    }
+  },
+  "placements": [
+    {
+      "id": "sun",
+      "system": "Astrology",
+      "role": "Sun",
+      "value": "Gemini",
+      "mark": "♊︎",
+      "title": "The connector",
+      "text": "I learn by talking, reading and trying things. Curiosity is the engine, and conversation is how I think.",
+      "themes": [
+        "express"
+      ]
+    },
+    {
+      "id": "moon",
+      "system": "Astrology",
+      "role": "Moon",
+      "value": "Capricorn",
+      "mark": "♑︎",
+      "title": "The climber",
+      "text": "Emotionally I need respect, progress and a summit to climb. I feel safest when I'm building toward something.",
+      "themes": [
+        "build",
+        "lead"
+      ]
+    },
+    {
+      "id": "rising",
+      "system": "Astrology",
+      "role": "Rising",
+      "value": "Cancer, Leo cusp",
+      "mark": "♋︎",
+      "title": "The warm doorway",
+      "text": "People first meet someone warm, perceptive and a little guarded. My rising sits on the very edge of Leo, so the warmth comes with a performer's spark.",
+      "themes": [
+        "feel",
+        "express"
+      ],
+      "short": "Cancer"
+    },
+    {
+      "id": "lp",
+      "system": "Numerology",
+      "role": "Life Path",
+      "value": "8",
+      "mark": "8",
+      "title": "Power and impact",
+      "text": "The life lesson is learning to run things, make them scale and hold power well.",
+      "themes": [
+        "build",
+        "lead"
+      ]
+    },
+    {
+      "id": "expr",
+      "system": "Numerology",
+      "role": "Expression",
+      "value": "9",
+      "mark": "9",
+      "title": "The big picture",
+      "text": "My name carries compassion and completion: seeing the whole and giving back.",
+      "themes": [
+        "feel"
+      ]
+    },
+    {
+      "id": "soul",
+      "system": "Numerology",
+      "role": "Soul Urge",
+      "value": "7",
+      "mark": "7",
+      "title": "The seeker within",
+      "text": "Under everything, I want truth, understanding and time alone to think.",
+      "themes": [
+        "insight"
+      ]
+    },
+    {
+      "id": "type",
+      "system": "Human Design",
+      "role": "HD Type",
+      "value": "Generator",
+      "mark": "◉",
+      "title": "Renewable energy",
+      "text": "Sustainable life-force energy. My best work comes from responding to what lights me up, not from forcing. Satisfaction means I'm on track; frustration means I've drifted.",
+      "themes": [
+        "build"
+      ],
+      "short": "Generator"
+    },
+    {
+      "id": "profile",
+      "system": "Human Design",
+      "role": "Profile",
+      "value": "6/2 Role Model / Hermit",
+      "mark": "6/2",
+      "title": "Live it, then show it",
+      "text": "I learn by living it, step back to integrate, then become an example. My gifts come out when I get time alone and then get called out.",
+      "themes": [
+        "insight"
+      ],
+      "short": "6/2"
+    },
+    {
+      "id": "auth",
+      "system": "Human Design",
+      "role": "Authority",
+      "value": "Sacral",
+      "mark": "≋",
+      "title": "Gut first",
+      "text": "My clearest decisions are the body's instant yes or no, in the moment, before my head starts arguing.",
+      "themes": [
+        "build"
+      ]
+    },
+    {
+      "id": "chinese",
+      "system": "Chinese zodiac",
+      "role": "Chinese year",
+      "value": "Metal Dragon",
+      "mark": "龍",
+      "title": "Sharp-edged ambition",
+      "text": "Ambitious, charismatic and decisive. Metal adds focus and an edge.",
+      "themes": [
+        "lead",
+        "express"
+      ],
+      "short": "Dragon"
+    },
+    {
+      "id": "enn",
+      "system": "Enneagram",
+      "role": "Enneagram",
+      "value": "4 Individualist",
+      "mark": "4",
+      "title": "To be truly myself",
+      "text": "The core motivation is authenticity. The growth edge is acting on feelings, not only exploring them.",
+      "themes": [
+        "express",
+        "feel"
+      ],
+      "short": "4"
+    }
+  ],
+  "bodygraph": {
+    "defined": [
+      "G",
+      "Sacral"
+    ],
+    "channel": "Channel 15–5, Rhythm: being in the flow",
+    "cross": "Left Angle Cross of Education",
+    "note": "Two defined centers joined by one channel. Identity and life-force are my constants; the seven open centers are where I take in and amplify the people around me."
+  },
+  "elements": {
+    "Fire": 0,
+    "Earth": 1,
+    "Air": 1,
+    "Water": 1,
+    "note": "Air sun, Earth moon, Water rising. Fire is the one I practice: move first, start before I feel ready."
+  },
+  "numbers": [
+    {
+      "n": "8",
+      "label": "Life Path",
+      "text": "Power, scale, impact"
+    },
+    {
+      "n": "9",
+      "label": "Expression",
+      "text": "Compassion, completion"
+    },
+    {
+      "n": "7",
+      "label": "Soul Urge",
+      "text": "Truth, solitude, depth"
+    }
+  ],
+  "choices": [
+    {
+      "id": "career",
+      "label": "Career",
+      "chips": [
+        "Creative technologist",
+        "Audio & music-tech product",
+        "Sound design & production",
+        "Content & brand",
+        "Teaching & speaking",
+        "Founder / operator"
+      ],
+      "text": "Work I respond to with a full-body yes, where I can master a craft and then scale it. Life Path 8 rewards running things; Gemini needs variety and an audience."
+    },
+    {
+      "id": "wealth",
+      "label": "Wealth",
+      "text": "Money comes most naturally through building and leading: owning my work, scaling it, and putting my voice behind it. Expression 9 says the best returns come from work with a mission."
+    },
+    {
+      "id": "expression",
+      "label": "Expression",
+      "text": "I'm most myself sharing ideas and art with an audience, and making things that last. As a 6/2, the lived experience is the material, so the process belongs in the work."
+    },
+    {
+      "id": "places",
+      "label": "Places",
+      "text": "Open, culture-rich cities full of ideas and conversation, with mountains or wild nature in reach for the Capricorn moon, and water nearby for the Cancer rising."
+    },
+    {
+      "id": "health",
+      "label": "Health",
+      "text": "Breath, cycling and dance for the Air sun; strength training, long walks and real sleep for the Earth moon. As a Generator: spend the energy fully on good work, then sleep."
+    },
+    {
+      "id": "love",
+      "label": "Love",
+      "text": "I feel loved through respect, steady progress and someone building alongside me. The right partner asks real questions and trusts my gut yes or no. Signs that flow with a Gemini sun: Libra, Aquarius, Aries, Leo, Sagittarius."
+    }
+  ],
+  "personalYearBase": {
+    "year": 2026,
+    "value": 7
+  },
+  "years": {
+    "1": [
+      "New beginnings",
+      "Plant seeds, launch, choose a direction."
+    ],
+    "2": [
+      "Patience and partnership",
+      "Slow growth, collaboration, nurturing what started."
+    ],
+    "3": [
+      "Expression",
+      "Create, share, show up, be visible."
+    ],
+    "4": [
+      "Foundations",
+      "Systems, routines, health, the unglamorous work."
+    ],
+    "5": [
+      "Change",
+      "Movement, pivots, saying yes to the new."
+    ],
+    "6": [
+      "Responsibility",
+      "Home, commitments, care, beauty."
+    ],
+    "7": [
+      "Reflection",
+      "Study, rest, go inward. Answers come from inside."
+    ],
+    "8": [
+      "Harvest and power",
+      "Career, money, recognition for past effort."
+    ],
+    "9": [
+      "Completion",
+      "Finish, release, clear space for the next cycle."
+    ]
+  },
+  "footnote": "These are lenses for reflection, not facts. Calculated from my birth chart with a custom tool."
+}
