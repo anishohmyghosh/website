@@ -1,16 +1,16 @@
 :root {
-  --bg: #e8edeb;
-  --surface: #f3f6f5;
-  --ink: #0b1b20;
-  --muted: #475a5f;
-  --line: #c3cfcb;
-  --accent: #0d5360;
-  --accent-soft: #d3e2e0;
-  --clay: #a8460f;
-  --on-accent: #f3f6f5;
-  --moss: #0b1b20;
-  --hi: #f4c430;
-  --serif: 'Instrument Serif', Georgia, serif;
+  --bg: #f3f0e7;
+  --surface: #faf8f2;
+  --ink: #252d2c;
+  --muted: #5a615c;
+  --line: #d3d3c6;
+  --accent: #35604a;
+  --accent-soft: #e2e8d9;
+  --clay: #9a5232;
+  --on-accent: #faf8f2;
+  --moss: #252d2c;
+  --hi: #d6ac62;
+  --serif: 'Fraunces', Georgia, serif;
   --text: 'Source Serif 4', Georgia, serif;
   --sans: 'Hanken Grotesk', system-ui, -apple-system, sans-serif;
   --radius: 3px;
@@ -20,14 +20,14 @@
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --bg: #07131a; --surface: #0e232c; --ink: #e8edeb; --muted: #9fb1b4; --line: #1d3540;
-    --accent: #7fcfdc; --accent-soft: #123039; --clay: #f08a4b; --on-accent: #07131a; --moss: #0e232c;
+    --bg: #101817; --surface: #182321; --ink: #f3f0e7; --muted: #a5aca6; --line: #2b3733;
+    --accent: #b5c9a5; --accent-soft: #1f2c27; --clay: #d9946b; --on-accent: #101817; --moss: #182321;
     color-scheme: dark;
   }
 }
 :root[data-theme="dark"] {
-  --bg: #07131a; --surface: #0e232c; --ink: #e8edeb; --muted: #9fb1b4; --line: #1d3540;
-  --accent: #7fcfdc; --accent-soft: #123039; --clay: #f08a4b; --on-accent: #07131a; --moss: #0e232c;
+  --bg: #101817; --surface: #182321; --ink: #f3f0e7; --muted: #a5aca6; --line: #2b3733;
+  --accent: #b5c9a5; --accent-soft: #1f2c27; --clay: #d9946b; --on-accent: #101817; --moss: #182321;
   color-scheme: dark;
 }
 
@@ -45,10 +45,10 @@ body {
 }
 img { max-width: 100%; height: auto; display: block; }
 a { color: var(--accent); text-underline-offset: .2em; }
-h1, h2, h3, h4 { font-family: var(--serif); font-weight: 400; line-height: 1.08; letter-spacing: -.01em; text-wrap: balance; overflow-wrap: break-word; }
+h1, h2, h3, h4 { font-family: var(--serif); font-weight: 400; line-height: 1.12; letter-spacing: -.015em; text-wrap: balance; overflow-wrap: break-word; }
 h1 { font-size: clamp(2.2rem, 5vw, 3.6rem); margin: 0 0 .6rem; }
 h2 { font-size: clamp(1.6rem, 3vw, 2.2rem); margin: 0 0 1rem; }
-::selection { background: var(--hi); color: #0b1b20; }
+::selection { background: var(--hi); color: #252d2c; }
 :focus-visible { outline: 3px solid var(--hi); outline-offset: 3px; }
 button, .button, .btn, .tag, .nav, .more, .pdf-meta, .fine, .foot, input, select { font-family: var(--sans); }
 

@@ -10,7 +10,7 @@ const fullTitle = title ? `${title} | ${site.name}` : `${site.name} | ${site.tag
 const path = unbase(Astro.url.pathname).replace(/\/$/, '') || '/';
 const isActive = (href: string) => (href === '/' ? path === '/' : path.startsWith(href) || (href === '/projects' && path.startsWith('/post')));
 const ff = (fam: string, file: string, style = 'normal', w = '400') => `@font-face{font-family:"${fam}";src:url("${u('/fonts/' + file)}") format("woff2");font-weight:${w};font-style:${style};font-display:swap}`;
-const fontCss = [ff('Instrument Serif','instrument-serif-400-latin.woff2'), ff('Instrument Serif','instrument-serif-400-italic-latin.woff2','italic'), ff('Source Serif 4','source-serif-4-latin.woff2','normal','200 900'), ff('Source Serif 4','source-serif-4-italic-latin.woff2','italic','200 900'), ff('Hanken Grotesk','hanken-grotesk-latin.woff2','normal','100 900')].join('');
+const fontCss = [ff('Fraunces','fraunces-latin.woff2','normal','100 900'), ff('Fraunces','fraunces-italic-latin.woff2','italic','100 900'), ff('Source Serif 4','source-serif-4-latin.woff2','normal','200 900'), ff('Source Serif 4','source-serif-4-italic-latin.woff2','italic','200 900'), ff('Hanken Grotesk','hanken-grotesk-latin.woff2','normal','100 900')].join('');
 const ogImage = image ? new URL(u(image), Astro.site ?? Astro.url).href : undefined;
 ---
 <!doctype html>
