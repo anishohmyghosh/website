@@ -9,6 +9,8 @@ cover: ./cover.jpg
 Geoizer is a synthesizer that you play by choosing a place. Click anywhere on the globe and it reads that spot. It looks at eight years of satellite imagery, the elevation of the land, air quality, ocean waves, rivers, earthquakes, nearby species, roads and railways, and the night lights. Then it turns all of it into sound.
 
 <a class="button" href="https://anishohmyghosh.github.io/geoizer/">Play Geoizer</a>
+<a class="button" href="https://anishohmyghosh.github.io/website/papers/geoizer/">Read the illustrated paper</a>
+<a class="button" href="https://anishohmyghosh.github.io/website/papers/geoizer/Geoizer_EveryPlaceIsAnInstrument_v0.2.pdf">Download the PDF (9.5 MB)</a>
 
 **The land is the oscillator.** Each west-to-east slice of terrain becomes one cycle of a waveform, and 64 slices from north to south make a wavetable. Mountains give jagged, bright waves, and plains give soft ones. Cliffs are detected the way a producer finds transients in a drum loop, and they move the filter as you play. Rises open it and drops darken it.
 
