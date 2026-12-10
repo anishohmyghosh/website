@@ -7,7 +7,6 @@ const posts = (await getPosts()).filter((p) => p.data.tags.includes('Research'))
 ---
 <Base title="Research" description="Music engineering research at the intersection of music production, machine learning, and human-computer interaction.">
   <section class="wrap section">
-    <p class="eyebrow">Research</p>
     <h1>Music Engineering Research</h1>
     <p class="lead">My research is at the intersection of music production, machine learning, and human-computer interaction. Browse my projects below. I have a collection of studies, papers, and prototypes that intertwine these disciplines.</p>
     <ol class="list">
@@ -31,10 +30,10 @@ const posts = (await getPosts()).filter((p) => p.data.tags.includes('Research'))
 </Base>
 <style>
   .list { list-style: none; padding: 0; margin: 2.5rem 0 0; display: grid; gap: 1.25rem; }
-  .row { display: grid; gap: 1.25rem; padding: 1rem; border-radius: var(--radius); background: var(--surface); border: 1px solid var(--line); text-decoration: none; color: var(--ink); transition: all .25s ease; }
-  .row:hover { border-color: var(--accent); box-shadow: var(--shadow); }
+  .row { display: grid; gap: 1.25rem; padding: 1.4rem 0; border-top: 1px solid var(--line); text-decoration: none; color: var(--ink); }
+  .row:hover h3 { text-decoration: underline; text-decoration-thickness: 2px; text-decoration-color: var(--hi); text-underline-offset: .2em; }
   @media (min-width: 720px) { .row { grid-template-columns: 340px 1fr; align-items: center; } }
-  .img { aspect-ratio: 16 / 10; border-radius: 12px; overflow: hidden; background: var(--line); }
+  .img { aspect-ratio: 16 / 10; border-radius: 2px; overflow: hidden; background: var(--line); }
   .img :global(img) { width: 100%; height: 100%; object-fit: cover; }
   .txt time { font-size: .85rem; color: var(--muted); }
   .txt h2 { font-size: 1.5rem; margin: .3rem 0 .5rem; }

@@ -50,14 +50,13 @@ h1 { font-size: clamp(2.2rem, 5vw, 3.6rem); margin: 0 0 .6rem; }
 h2 { font-size: clamp(1.6rem, 3vw, 2.2rem); margin: 0 0 1rem; }
 ::selection { background: var(--hi); color: #0b1b20; }
 :focus-visible { outline: 3px solid var(--hi); outline-offset: 3px; }
-button, .button, .btn, .tag, .nav, .eyebrow, .more, .pdf-meta, .fine, .foot, input, select { font-family: var(--sans); }
+button, .button, .btn, .tag, .nav, .more, .pdf-meta, .fine, .foot, input, select { font-family: var(--sans); }
 
 .wrap { width: 100%; max-width: var(--wrap); margin: 0 auto; padding: 0 16px; }
 @media (min-width: 700px) { .wrap { padding: 0 28px; } }
 .section { padding-block: clamp(2.5rem, 6vw, 4.5rem); }
 /* Side margins only matter once the window is narrower than the content; on wide screens keep sections full width. */
 @media (min-width: 1180px) { .wrap.section { padding-inline: 0; } }
-.eyebrow { font-family: var(--sans); text-transform: uppercase; letter-spacing: .14em; font-size: .78rem; color: var(--clay); font-weight: 600; margin: 0 0 .6rem; }
 .lead { font-size: 1.15rem; color: var(--muted); max-width: 46rem; }
 .section-head { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 1rem; margin-bottom: 1.5rem; }
 .section-head h2 { margin: 0; }
@@ -72,7 +71,7 @@ button, .button, .btn, .tag, .nav, .eyebrow, .more, .pdf-meta, .fine, .foot, inp
   background: var(--accent); color: var(--on-accent); text-decoration: none; font-weight: 500; font-size: .95rem;
   border: 1px solid var(--accent); transition: background .2s ease, color .2s ease;
 }
-.button:hover, .btn:hover { background: var(--ink); color: var(--bg); border-color: var(--ink); box-shadow: 0 3px 0 var(--hi); }
+.button:hover, .btn:hover { background: var(--ink); color: var(--bg); border-color: var(--ink); }
 .btn.ghost { background: transparent; color: var(--ink); border-color: var(--line); }
 .btn.ghost:hover { border-color: var(--accent); }
 

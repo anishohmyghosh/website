@@ -13,7 +13,6 @@ const designPosts = posts.filter((p) => p.data.tags.includes('Design') || p.data
 ---
 <Base title="Artwork" description="Music, graphics, and design work by Anish Ghosh.">
   <section class="wrap section">
-    <p class="eyebrow">Artwork</p>
     <h1>Music</h1>
     <div class="players">
       {music.players.map((m) => <div><h3>{m.title}</h3><Embed url={m.url} /></div>)}

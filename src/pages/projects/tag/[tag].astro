@@ -12,7 +12,6 @@ const { tag, posts, total } = Astro.props;
 ---
 <Base title={tag.name} description={tag.description || `Projects tagged ${tag.name}`}>
   <section class="wrap section">
-    <p class="eyebrow">Tag · {tag.count} posts</p>
     <h1>{tag.name}</h1>
     {tag.description && <p class="lead">{tag.description}</p>}
     <div class="filters"><TagChips active={tag.slug} total={total} /></div>
