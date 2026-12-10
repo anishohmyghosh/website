@@ -9,6 +9,8 @@ const { title, description = site.description, image } = Astro.props;
 const fullTitle = title ? `${title} | ${site.name}` : `${site.name} | ${site.tagline}`;
 const path = unbase(Astro.url.pathname).replace(/\/$/, '') || '/';
 const isActive = (href: string) => (href === '/' ? path === '/' : path.startsWith(href) || (href === '/projects' && path.startsWith('/post')));
+const ff = (fam: string, file: string, style = 'normal', w = '400') => `@font-face{font-family:"${fam}";src:url("${u('/fonts/' + file)}") format("woff2");font-weight:${w};font-style:${style};font-display:swap}`;
+const fontCss = [ff('Instrument Serif','instrument-serif-400-latin.woff2'), ff('Instrument Serif','instrument-serif-400-italic-latin.woff2','italic'), ff('Source Serif 4','source-serif-4-latin.woff2','normal','200 900'), ff('Source Serif 4','source-serif-4-italic-latin.woff2','italic','200 900'), ff('Hanken Grotesk','hanken-grotesk-latin.woff2','normal','100 900')].join('');
 const ogImage = image ? new URL(u(image), Astro.site ?? Astro.url).href : undefined;
 ---
 <!doctype html>
@@ -24,9 +26,7 @@ const ogImage = image ? new URL(u(image), Astro.site ?? Astro.url).href : undefi
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" href={u("/favicon.svg")} type="image/svg+xml" />
     <link rel="alternate" type="application/rss+xml" title={site.name} href={u("/rss.xml")} />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&display=swap" rel="stylesheet" />
+    <style is:inline set:html={fontCss}></style>
     <script is:inline>
       try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch {}
     </script>
@@ -88,10 +88,10 @@ const ogImage = image ? new URL(u(image), Astro.site ?? Astro.url).href : undefi
   .brand span { color: var(--accent); font-style: italic; font-weight: 400; margin-left: .15em; }
   .nav { display: flex; gap: .25rem; margin-left: auto; overflow-x: auto; scrollbar-width: none; }
   .nav::-webkit-scrollbar { display: none; }
-  .nav a { padding: .4rem .8rem; border-radius: 999px; color: var(--muted); text-decoration: none; font-size: .95rem; white-space: nowrap; transition: all .2s ease; }
+  .nav a { padding: .4rem .8rem; border-radius: 3px; color: var(--muted); text-decoration: none; font-size: .95rem; white-space: nowrap; transition: all .2s ease; }
   .nav a:hover { color: var(--ink); background: var(--surface); }
   .nav a.active { color: var(--ink); background: var(--accent-soft); }
-  .theme { flex: none; display: grid; place-items: center; width: 2.2rem; height: 2.2rem; border-radius: 999px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); cursor: pointer; }
+  .theme { flex: none; display: grid; place-items: center; width: 2.2rem; height: 2.2rem; border-radius: 3px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); cursor: pointer; }
   @media (max-width: 720px) {
     .bar { flex-wrap: wrap; padding-top: .6rem; padding-bottom: .4rem; row-gap: .3rem; }
     .nav { order: 3; width: 100%; margin: 0; flex-wrap: wrap; overflow: visible; gap: .2rem; }
