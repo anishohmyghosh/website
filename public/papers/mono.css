@@ -24,7 +24,7 @@ img,svg{display:block;max-width:100%}
 .cover .sub{font:300 clamp(1.1rem,2.3vw,1.45rem)/1.4 "Hanken Grotesk",sans-serif;max-width:40rem;margin:0 0 2.2rem;color:#dfe9ea}
 .cover .by{display:flex;flex-wrap:wrap;gap:.4rem 2rem;font:500 .85rem/1.4 "Hanken Grotesk",sans-serif;letter-spacing:.04em;color:#cfdcde}
 .cover .by b{color:#fff;font-weight:700}
-.duo-cover{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);align-items:center;gap:clamp(1rem,3vw,3rem);padding:0 var(--pad);min-height:100vh;background:radial-gradient(120% 90% at 50% 0%,#10303a 0%,var(--deep) 62%)}
+.duo-cover{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);align-items:center;gap:clamp(1rem,3vw,3rem);padding:0 var(--pad);min-height:100vh;background:var(--deep)}
 .duo-cover::before{display:none}
 .duo{display:grid;grid-template-columns:1fr;gap:clamp(1rem,2.4vw,2rem);padding:clamp(2.4rem,5vw,4rem) 0}
 .duo figure{margin:0}.wv2{position:relative}.wv2>img:first-child{width:100%;border:1px solid #1d3540;border-radius:3px}
@@ -82,7 +82,7 @@ td.n{text-align:right}tbody th{text-transform:none;letter-spacing:0;font-size:.9
 /* process */
 .tl{position:relative;margin:2.4rem 0 0;display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:2px solid var(--ink)}
 .tl>div{padding:1.2rem 1.4rem 0 0;position:relative}.tl>div::before{content:"";position:absolute;top:-.55rem;left:0;width:1rem;height:1rem;background:var(--yel);border:2px solid var(--ink);border-radius:50%}
-.tl h4{font:700 .8rem/1.2 "Hanken Grotesk",sans-serif;letter-spacing:.1em;text-transform:uppercase;margin:.8rem 0 .4rem}.tl p{font:400 .92rem/1.5 "Hanken Grotesk",sans-serif;margin:.3rem 0;color:var(--ink2)}
+.tl h3{font:700 .8rem/1.2 "Hanken Grotesk",sans-serif;letter-spacing:.1em;text-transform:uppercase;margin:.8rem 0 .4rem}.tl p{font:400 .92rem/1.5 "Hanken Grotesk",sans-serif;margin:.3rem 0;color:var(--ink2)}
 .ba{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.6rem;margin-top:2.4rem}
 .ba figure{margin:0;background:var(--gel2);padding:1.2rem 1.2rem 1rem}.ba svg{width:100%;height:auto}
 .ba figcaption{font:400 .88rem/1.5 "Hanken Grotesk",sans-serif;margin-top:.6rem;color:var(--ink2)}.ba figcaption b{color:var(--ink)}
