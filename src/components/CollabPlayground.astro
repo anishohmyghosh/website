@@ -36,7 +36,13 @@ const items = collabs.items.map((c) => ({ ...c, logo: u(c.logo), link: u(c.link)
       this.img.src = it.logo;
     }
     hit(mx: number, my: number) { return this.loaded && Math.abs(mx - this.x) < this.dw / 2 && Math.abs(my - this.y) < this.dh / 2; }
-    draw() { if (this.loaded) ctx.drawImage(this.img, this.x - this.dw / 2, this.y - this.dh / 2, this.dw, this.dh); }
+    draw() {
+      if (!this.loaded) return;
+      // logos are made for light backgrounds, so each sits on its own light tile on the dark card
+      const pw = this.dw / 2 + 10, ph = this.dh / 2 + 10;
+      ctx.fillStyle = '#e4e5da'; ctx.beginPath(); ctx.roundRect(this.x - pw, this.y - ph, pw * 2, ph * 2, 10); ctx.fill();
+      ctx.drawImage(this.img, this.x - this.dw / 2, this.y - this.dh / 2, this.dw, this.dh);
+    }
   }
 
   function resize() {
@@ -100,8 +106,7 @@ const items = collabs.items.map((c) => ({ ...c, logo: u(c.logo), link: u(c.link)
   frame();
 </script>
 <style>
-  /* Soft grey card in both themes: the logos are made for a light background. */
-  .playground { position: relative; height: 360px; border-radius: var(--radius); background: #e4e5da; border: 1px solid #dccaa9; overflow: hidden; touch-action: pan-y; }
+  .playground { position: relative; height: 360px; border-radius: var(--radius); background: var(--surface); border: 1px solid var(--line); overflow: hidden; touch-action: pan-y; }
   canvas { display: block; cursor: grab; }
   .sr-list { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
   .sr-list a:focus { position: fixed; }
