@@ -9,6 +9,8 @@ cover: ./cover.jpg
 Epochannel is a small station that makes one new transmission a day. The music is composed by code I wrote, in real time, inside a browser engine: chords, grooves, textures and mixing are all rules and random choices within limits, not a generative audio model. Each day's set is different, and each one is rendered to a long video you can leave on while you work.
 
 <a class="button" href="https://www.youtube.com/channel/UCc2ynWkCR-zia3DnnPiPRpw">Watch on YouTube</a>
+<a class="button" href="https://anishohmyghosh.github.io/website/papers/epo/">Read the illustrated paper</a>
+<a class="button" href="https://anishohmyghosh.github.io/website/papers/epo/Epo_AStationThatComposesItself_v0.1.pdf">Download the PDF (1.6 MB)</a>
 
 **The engine.** It grew out of a personal focus app I use called Flowgeist, which builds sessions of procedural house and ambient music. For the station I added a way to render a set faster than real time, split into chunks that start on bar lines so the joins are inaudible.
 
