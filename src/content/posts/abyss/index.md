@@ -9,6 +9,8 @@ cover: ./cover.jpg
 Abyss is a bass synthesizer whose interface is the ocean floor. Spin the globe, pick a place in the sea, and a slice of the measured seabed becomes the waveform. Draw a route across it and the ground writes the bass line: steep ground plays, flat ground rests, and deeper notes sit lower, snapped to the scale you choose.
 
 <a class="button" href="https://anishohmyghosh.github.io/abyss/">Play Abyss</a>
+<a class="button" href="https://anishohmyghosh.github.io/website/papers/abyss/">Read the illustrated paper</a>
+<a class="button" href="https://anishohmyghosh.github.io/website/papers/abyss/Abyss_BassSynthFromTheOceanFloor_v0.1.pdf">Download the PDF (2.3 MB)</a>
 
 **Sound, Place and Motion** are three separate choices. Lock any of them and press Explore to change the rest. Ten factory presets pair a bass sound with a place, such as Hadal 808 at the Mariana Trench, Rift Reese on the Mid-Atlantic Ridge, and Blue Hole Sub in the Bahamas.
 
