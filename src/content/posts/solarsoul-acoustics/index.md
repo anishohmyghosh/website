@@ -1,5 +1,5 @@
 ---
-title: "Soular Acoustics: Absorb Where It Hurts, Reflect Where It Sings"
+title: "Soular Acoustics: Conceptual Biomaterials for Sound Absorption"
 date: 2026-11-07
 description: "A design concept for acoustic materials that are grown, tuned to a place and returned to the soil: absorbers aimed at the hums that harm us, reflectors that carry the sounds worth keeping."
 tags: [Design, Research]
