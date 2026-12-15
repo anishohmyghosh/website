@@ -17,7 +17,7 @@ Audiorium is a product concept built on a music recommendation algorithm that I 
 - **Queue by sound:** pick a song, and the next one is its nearest neighbour in sound, then that song's neighbour, and so on.
 - **Rule-based ordering:** results are drawn from a wider pool of top matches with slight randomization, so near-ties trade places instead of the same few songs always winning.
 
-The demo runs entirely in the browser on 250 Creative Commons clips from the Free Music Archive, balanced across eight genres.
+The demo runs entirely in the browser on 1,000 Creative Commons clips from the Free Music Archive, 125 from each of its eight genres.
 
 ## Results
 
