@@ -19,8 +19,6 @@ const items = collabs.items.map((c) => ({ ...c, logo: u(c.logo), link: u(c.link)
   const ctx = canvas.getContext('2d')!;
   const items: Item[] = JSON.parse(wrap.dataset.items!);
   let W = 0, H = 0;
-  const root = document.documentElement, dm = matchMedia('(prefers-color-scheme: dark)');
-  const isDark = () => (root.dataset.theme ? root.dataset.theme === 'dark' : dm.matches);
   const dpr = Math.min(window.devicePixelRatio || 1, 2);
 
   class Node {
@@ -40,11 +38,6 @@ const items = collabs.items.map((c) => ({ ...c, logo: u(c.logo), link: u(c.link)
     hit(mx: number, my: number) { return this.loaded && Math.abs(mx - this.x) < this.dw / 2 && Math.abs(my - this.y) < this.dh / 2; }
     draw() {
       if (!this.loaded) return;
-      // logos are made for light backgrounds: on the light card they sit bare, on the dark card each gets a light tile
-      if (isDark()) {
-        const pw = this.dw / 2 + 10, ph = this.dh / 2 + 10;
-        ctx.fillStyle = '#e4e5da'; ctx.beginPath(); ctx.roundRect(this.x - pw, this.y - ph, pw * 2, ph * 2, 10); ctx.fill();
-      }
       ctx.drawImage(this.img, this.x - this.dw / 2, this.y - this.dh / 2, this.dw, this.dh);
     }
   }
@@ -110,7 +103,7 @@ const items = collabs.items.map((c) => ({ ...c, logo: u(c.logo), link: u(c.link)
   frame();
 </script>
 <style>
-  .playground { position: relative; height: 360px; border-radius: var(--radius); background: var(--surface); border: 1px solid var(--line); overflow: hidden; touch-action: pan-y; }
+  .playground { position: relative; height: 360px; border-radius: var(--radius); background: #faf8f2; border: 1px solid var(--line); /* logos are made for light backgrounds, so the card stays light in dark mode too */ overflow: hidden; touch-action: pan-y; }
   canvas { display: block; cursor: grab; }
   .sr-list { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
   .sr-list a:focus { position: fixed; }
